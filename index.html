@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 2027 ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#080914;color:white;font-family:Arial,sans-serif;text-align:center;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none}
+.star{position:absolute;background:gold;border-radius:50%;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{from{opacity:.2}to{opacity:1}}
+.container{position:relative;z-index:2;padding:70px 18px;max-width:850px;margin:auto}
+.tag{color:#f8d477;letter-spacing:3px;font-size:13px;margin-bottom:25px}
+h1{font-size:clamp(40px,10vw,85px);color:#ffda78;text-shadow:0 0 25px #c58a32;margin:15px 0}
+.year{font-size:clamp(65px,16vw,130px);font-weight:bold;background:linear-gradient(90deg,#fff0ad,#e7a52e,#fff5c9);-webkit-background-clip:text;color:transparent}
+.subtitle{color:#d8d8e8;font-size:18px;line-height:1.8;margin:20px auto}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,215,120,.35);border-radius:20px;padding:28px 22px;margin:25px 0}
+.card h2{color:#ffdb83;margin-bottom:15px}
+.card p{color:#e3e3ec;line-height:1.9;font-size:16px}
+button{background:linear-gradient(90deg,#b77b20,#f9d77c);color:#17100a;border:none;padding:15px 28px;border-radius:30px;font-size:16px;font-weight:bold;cursor:pointer;margin:12px}
+#message{color:#ffdc8a;margin:20px auto;line-height:1.8}
+footer{color:#aaa;padding:30px 15px;font-size:13px}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<main class="container">
+<div class="tag">NAYI SHURUAT • NAYI UMEED</div>
+<p>✨ Khush Aamdeed Ek Naye Saal Mein ✨</p>
+<h1>Happy New Year</h1>
+<div class="year">2027</div>
+<p class="subtitle">Naye Khwab, Nayi Khushiyan, Nayi Umeedein Aur Naye Kamyabi Ke Safar!</p>
+
+<div class="card">
+<h2>❤️ Mere Pyare Dosto</h2>
+<p>Mere tamam pyare dosto, dua hai ke ye naya saal aap sab ke liye bohat sari khushiyan, kamyabi aur haseen yaadein lekar aaye. Hamesha muskurate raho aur zindagi mein aage barhte raho. Aap sab meri zindagi ka ek khoobsurat hissa ho.</p>
+</div>
+
+<div class="card">
+<h2>🤝 Mere Pyare Bhaiyo</h2>
+<p>Mere pyare bhaiyo, aap sab meri zindagi ka ek khaas hissa ho. Dua hai ke ye naya saal aap sab ke liye khushiyan, sehat, izzat aur bepanah kamyabi lekar aaye. ❤️</p>
+</div>
+
+<div class="card">
+<h2>🎓 Mere Mohtaram Teachers</h2>
+<p>Mere tamam mohtaram teachers, aapki rehnumai, mehnat aur ilm hamare liye bohat qeemti hai. Aapne hamesha humein behtar banne ka hosla diya hai. Dua hai ke ye naya saal aapke liye sehat, izzat, khushiyan aur kamyabi lekar aaye. Aap sab ka dil se shukriya!</p>
+</div>
+
+<div class="card">
+<h2>🌟 Sab Ke Liye Ek Khaas Paigham</h2>
+<p>Zindagi ka har din khushiyon se bhara ho, har khwab haqeeqat ban jaye, har mushkil asaan ho jaye, aur har qadam par kamyabi aapka muqaddar bane. Aap sab ko naye saal ki bohat bohat mubarak ho!</p>
+</div>
+
+<button onclick="showWish()">🎁 Apna Khaas Wish Dekhein</button>
+<div id="message"></div>
+<footer>Dil Se Banayi Gayi Website ❤️<br><br>Mere Dosto, Bhaiyo Aur Mohtaram Teachers Ke Naam<br><br>Welcome 2027 ✨</footer>
+</main>
+<script>
+const sky=document.getElementById("stars");
+for(let i=0;i<100;i++){const star=document.createElement("div");star.className="star";star.style.left=Math.random()*100+"%";star.style.top=Math.random()*100+"%";let size=Math.random()*3+1;star.style.width=size+"px";star.style.height=size+"px";star.style.animationDelay=Math.random()*3+"s";sky.appendChild(star)}
+function showWish(){document.getElementById("message").innerHTML="🎆 Naya Saal Mubarak Ho! 🎆<br>Allah Aap Sab Ko Hamesha Khush Rakhe ❤️"}
+function firework(){const colors=["#ffdb75","#ff6584","#8eeaff","#ffffff"];for(let i=0;i<35;i++){const p=document.createElement("div");p.style.position="fixed";p.style.left=Math.random()*100+"vw";p.style.top=Math.random()*80+"vh";p.style.width="5px";p.style.height="5px";p.style.borderRadius="50%";p.style.background=colors[Math.floor(Math.random()*4)];p.style.zIndex="5";p.style.pointerEvents="none";document.body.appendChild(p);p.animate([{transform:"scale(1)",opacity:1},{transform:"translate("+(Math.random()*160-80)+"px,"+(Math.random()*160-80)+"px) scale(0)",opacity:0}],{duration:1200});setTimeout(()=>p.remove(),1300)}}
+setInterval(firework,2500);
+</script>
+</body>
+</html>
